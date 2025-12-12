@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>K. SAI NARESH — Frontend Developer & Blogger</title>
+
+  <!-- Google fonts -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page">
+    <header class="site-header" role="banner">
+      <a class="brand" href="#" aria-label="Homepage">
+        <div class="avatar" aria-hidden="true">KS</div>
+        <div class="brand-text">
+          <div class="name">K. SAI NARESH</div>
+          <div class="role">Frontend Developer • Blogger</div>
+        </div>
+      </a>
+
+      <nav class="site-nav" role="navigation" aria-label="Primary">
+        <button class="nav-btn" data-target="projects">Projects</button>
+        <button class="nav-btn" data-target="about">About</button>
+        <button class="nav-btn" data-target="contact">Contact</button>
+      </nav>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero" id="home" aria-labelledby="intro-heading">
+        <div class="hero-content">
+          <h1 id="intro-heading">Hi — I’m <span class="accent">K. SAI NARESH</span></h1>
+          <p class="lead">Designer-minded Frontend Developer building accessible, high-quality interfaces using semantic HTML & modern CSS. I also document my learning as a tech blogger.</p>
+
+          <div class="hero-actions">
+            <a class="btn primary" href="#contact">Hire / Contact</a>
+            <a class="btn outline" href="#projects">View Projects</a>
+            <a class="btn ghost" href="#" id="downloadResume">Download CV</a>
+          </div>
+
+          <ul class="meta">
+            <li><strong>Location</strong> Bangalore, India</li>
+            <li><strong>Education</strong> B.Tech — SMVIT (2024 — Present)</li>
+            <li><strong>Top skills</strong> HTML • CSS • Python</li>
+          </ul>
+        </div>
+
+        <aside class="hero-card" aria-label="Profile">
+          <div class="photo" role="img" aria-label="Profile photo placeholder">
+            <!-- placeholder gradient, replace with <img> if you have one -->
+            <svg width="100%" height="100%" viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect rx="20" width="160" height="160" fill="url(#g)"/>
+              <defs>
+                <linearGradient id="g" x1="0" x2="1">
+                  <stop offset="0" stop-color="#7c3aed"/>
+                  <stop offset="1" stop-color="#2563eb"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+
+          <div class="profile">
+            <h3 class="profile-name">K. Sai Naresh</h3>
+            <p class="profile-role">Frontend Developer & Blogger</p>
+            <p class="profile-desc">Focused on clean UI, responsive layouts, and performance. Learning modern JS & accessible patterns.</p>
+
+            <div class="skill-list">
+              <div class="skill">
+                <span>HTML</span>
+                <div class="bar"><span style="width:95%"></span></div>
+              </div>
+              <div class="skill">
+                <span>CSS</span>
+                <div class="bar"><span style="width:90%"></span></div>
+              </div>
+              <div class="skill">
+                <span>Python</span>
+                <div class="bar"><span style="width:75%"></span></div>
+              </div>
+            </div>
+
+            <div class="contact-sm">
+              <a class="link" href="mailto:saik211104@gmail.com">saik211104@gmail.com</a>
+              <a class="link" href="tel:+917879678521">+91 78796 78521</a>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <!-- PROJECTS -->
+      <section class="section" id="projects" aria-labelledby="projects-heading">
+        <h2 id="projects-heading">Selected Projects</h2>
+        <p class="section-lead">Practice and learning projects demonstrating interface polish, responsiveness and problem solving.</p>
+
+        <div class="projects-grid" role="list">
+          <!-- Project card -->
+          <article class="project-card" role="listitem">
+            <div class="card-media" aria-hidden="true">
+              <svg viewBox="0 0 800 400" preserveAspectRatio="none"><rect width="100%" height="100%" rx="8" fill="#eef2ff"/></svg>
+            </div>
+            <div class="card-body">
+              <h3>Personal Portfolio Site</h3>
+              <p class="muted">A responsive, minimal portfolio showcasing projects and blog posts. Focus on semantic HTML & CSS.</p>
+              <div class="card-meta">
+                <span>HTML • CSS</span>
+                <a class="chip" href="#" aria-label="View project">View</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" role="listitem">
+            <div class="card-media" aria-hidden="true"><svg viewBox="0 0 800 400" preserveAspectRatio="none"><rect width="100%" height="100%" rx="8" fill="#fff7ed"/></svg></div>
+            <div class="card-body">
+              <h3>UI Mini Experiments</h3>
+              <p class="muted">Collection of landing clones and micro-interactions to practice CSS layouts and animations.</p>
+              <div class="card-meta">
+                <span>HTML • CSS</span>
+                <a class="chip" href="#" aria-label="View project">View</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" role="listitem">
+            <div class="card-media" aria-hidden="true"><svg viewBox="0 0 800 400" preserveAspectRatio="none"><rect width="100%" height="100%" rx="8" fill="#eefaf6"/></svg></div>
+            <div class="card-body">
+              <h3>Blog — Learning Notes</h3>
+              <p class="muted">Guides and notes on HTML, CSS, and problem solving—written while learning and experimenting.</p>
+              <div class="card-meta">
+                <span>Writing • Documentation</span>
+                <a class="chip" href="#" aria-label="Read blog">Read</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" role="listitem">
+            <div class="card-media" aria-hidden="true"><svg viewBox="0 0 800 400" preserveAspectRatio="none"><rect width="100%" height="100%" rx="8" fill="#fff1f2"/></svg></div>
+            <div class="card-body">
+              <h3>Algorithm Practice (Python)</h3>
+              <p class="muted">Problem solving exercises to sharpen logic and algorithmic thinking using Python.</p>
+              <div class="card-meta">
+                <span>Python</span>
+                <a class="chip" href="#" aria-label="View solutions">View</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section class="section" id="about" aria-labelledby="about-heading">
+        <h2 id="about-heading">About</h2>
+        <div class="about-grid">
+          <div class="about-card">
+            <h3>Education</h3>
+            <p class="muted">Pursuing B.Tech (Computer Science / Engineering) — SMVIT Bangalore (2024 — Present). Focus on Web Technologies, Data Structures, and Software Engineering fundamentals.</p>
+          </div>
+
+          <div class="about-card">
+            <h3>Approach</h3>
+            <p class="muted">I care about clarity: readable markup, predictable CSS, and accessible components. I iterate fast, test frequently, and document what I learn through blog posts.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="section" id="contact" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">Contact</h2>
+        <p class="section-lead">I’m open to freelance projects, internships, and collaborations. Send a message below or email me directly.</p>
+
+        <div class="contact-grid">
+          <div class="contact-info card">
+            <h3>Get in touch</h3>
+            <p class="muted">Email: <a class="link" href="mailto:saik211104@gmail.com">saik211104@gmail.com</a></p>
+            <p class="muted">Phone: <a class="link" href="tel:+917879678521">+91 78796 78521</a></p>
+            <div class="socials">
+              <a class="link" href="#" aria-label="LinkedIn">LinkedIn</a>
+              <a class="link" href="#" aria-label="GitHub">GitHub</a>
+              <a class="link" href="#" aria-label="Blog">Blog</a>
+            </div>
+          </div>
+
+          <form class="card contact-form" id="contactForm" novalidate>
+            <label class="label">
+              Name
+              <input id="name" name="name" type="text" required placeholder="Your name">
+            </label>
+
+            <label class="label">
+              Email
+              <input id="email" name="email" type="email" required placeholder="you@example.com">
+            </label>
+
+            <label class="label">
+              Message
+              <textarea id="message" name="message" rows="5" required placeholder="Short message"></textarea>
+            </label>
+
+            <div class="form-actions">
+              <button type="submit" class="btn primary">Send Message</button>
+              <button type="button" class="btn outline" id="resetBtn">Reset</button>
+            </div>
+
+            <div id="formFeedback" role="status" aria-live="polite" class="form-feedback"></div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <div>© <span id="year"></span> K. Sai Naresh — Built with care.</div>
+      <div class="foot-links">
+        <a class="link" href="mailto:saik211104@gmail.com">Email</a>
+        <a class="link" href="#">Resume</a>
+        <a class="link" href="#">GitHub</a>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
